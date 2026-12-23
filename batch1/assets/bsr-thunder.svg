@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="82" height="106" viewBox="0 0 82 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Thunder" d="M24.8428 0H64.4419L38.8519 42.5104L82 38.6458L0 106L34.9294 48.5833L7.65831 52.2639L24.8428 0Z" fill="url(#paint0_linear_0_26)"/>
+<defs>
+<linearGradient id="paint0_linear_0_26" x1="41" y1="0" x2="41" y2="106" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF3C00"/>
+<stop offset="1" stop-color="#FF0078"/>
+</linearGradient>
+</defs>
+</svg>
